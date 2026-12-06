@@ -154,6 +154,7 @@ section { padding-block: 80px; }
 .pillar h3 { font-size: 1.3rem; }
 .pillar ul { margin: 0; padding-left: 1.1em; color: var(--text-muted); }
 .pillar li + li { margin-top: 8px; }
+.pillar p { margin: 0; color: var(--text-muted); }
 
 /* Gallery */
 .gallery {
